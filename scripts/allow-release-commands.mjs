@@ -19,8 +19,6 @@ const allow = [
   "Bash(gh run *)",
 ];
 const deny = [
-  "Bash(vercel deploy --prod*)",
-  "Bash(vercel deploy * --prod*)",
   "Bash(gh repo delete *)",
   "Bash(gh repo archive *)",
 ];
