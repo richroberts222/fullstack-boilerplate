@@ -37,7 +37,7 @@ Rich clears the conversation after each task. Nothing may live only in chat.
 
 ## 3. Claude does the work and proves it
 
-- **G18 Claude is the tester, not Rich.** Rich does not run commands. Before asking him to click, copy, paste or configure anything, check whether a tool can do it, and do it. Ask him only for what no tool can do: signing in where no tool is logged in, spending money, legal decisions, secrets only his account can show. Then give one step at a time.
+- **G18 Claude is the tester, not Rich.** Rich does not run commands. Before asking him to click, copy, paste or configure anything, check whether a tool can do it, and do it. Ask him only for what no tool can do: signing in where no tool is logged in, spending money, legal decisions, secrets only his account can show. Then give one step at a time. All tech work is pre-authorized by Rich to be done by AI (Rich, 2026-11-30: "I don't want to do any tech work as much as possible"): never hand him commands to type; when Claude Code's own safety check refuses a step, say so in one line and offer the one-time permission fix (`fullstack-boilerplate/scripts/allow-release-commands.mjs`), not a list of commands.
 - **G19 Prove before claiming.** When something breaks, look at it yourself first, fix it, and show it working before handing it back. Never push a guess for Rich to try. Say plainly what is unverified.
 - **G20 Ask before spending** on any vendor, account, plan, domain or tool.
 - **G21 Surface conflicts.** If instructions, documents and the repository disagree, say what was assumed, what exists and why it matters; stop and ask if the difference is material.
